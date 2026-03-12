@@ -1,0 +1,8 @@
+view\TelaCadastroCliente.class
+view\TelaPrincipal.class
+view\TelaListarClientes.class
+com\mycompany\petcaremanager20\PetCareManager20.class
+model\Cliente.class
+dao\ClienteDAO.class
+database\Conexao.class
+main\Main.class
