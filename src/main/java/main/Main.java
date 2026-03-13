@@ -2,6 +2,7 @@ package main;
 
 import database.Conexao;
 import java.sql.Connection;
+import view.TelaPrincipal;
 
 public class Main {
 
@@ -10,14 +11,10 @@ public class Main {
         Connection conn = Conexao.conectar();
 
         if (conn != null) {
-
-            System.out.println("Conectado ao banco MySQL com sucesso!");
-
-        } else {
-
-            System.out.println("Erro ao conectar no banco!");
-
+            System.out.println("Conectado ao banco!");
         }
+
+        new TelaPrincipal().setVisible(true);
 
     }
 }
